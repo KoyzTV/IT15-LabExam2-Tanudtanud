@@ -1,0 +1,5 @@
+# Place this file as .htaccess in sensitive directories
+
+# Deny all access
+Order deny,allow
+Deny from all
